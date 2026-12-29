@@ -1,0 +1,18 @@
+# Configuració mínima de doxygen per a la pràctica 2.
+# Per generar la documentació:   doxygen Doxyfile      (queda a html/index.html)
+PROJECT_NAME           = "EDA - Practica 2: ruta turistica"
+OUTPUT_DIRECTORY       = .
+INPUT                  = .
+FILE_PATTERNS          = *.h *.cpp
+EXCLUDE                = eines.h eines.cpp
+RECURSIVE              = NO
+OPTIMIZE_OUTPUT_FOR_C  = NO
+JAVADOC_AUTOBRIEF      = YES
+# La documentació ha de mostrar també la part privada de les classes
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+QUIET                  = YES

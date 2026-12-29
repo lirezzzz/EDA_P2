@@ -1,0 +1,14 @@
+Ús: ./p2 [-h] | [-v|-m] [-p <double>] [-t <double>] [--hotels] fitxer
+
+opció pot ser:
+  -h, --help       mostra aquest missatge d'ajuda i surt
+
+  -v               cerca ràpida amb un algoritme voraç
+  -m               cerca la millor solució:
+                   maximitza el nombre d'activitats i
+                   minimitza la variació
+  -p <double>      indica el preu mitjà objectiu per establiment (100 per defecte)
+  -t <double>      indica el marge de tolerància relatiu admès (0.10 per defecte)
+  --hotels         permet seleccionar només establiments de tipus hotel
+
+fitxer            fitxer CSV d'establiments turístics

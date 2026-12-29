@@ -1,0 +1,56 @@
+LLEGEIX.ME - Pràctica 2 d'Estructures de Dades i Algorítmica (EDA, curs 2026/27): configurant una ruta turística
+NOM COGNOMS - uXXXXXXX
+
+
+1. En quin estat està la pràctica
+Estan fets els tres algoritmes de l'enunciat:
+  - voraç (opció -v)
+  - backtracking que torna la primera solució vàlida (per defecte)
+  - backtracking que torna la millor solució (opció -m)
+També estan fets els paràmetres -p, -t, --hotels, -h/--help i els missatges d'error de l'enunciat.
+
+Amb turismeCurt.csv, amb els paràmetres de l'enunciat (-m -p 80 -t 0.05), el resultat és el mateix que a l'enunciat:
+12 activitats, variació 0 i preu mitjà 76. Les seleccions poden ser diferents de les de l'enunciat (l'enunciat ja diu que
+és possible), però són equivalents segons el criteri d'optimització.
+
+Limitació coneguda: amb establiments_llarg.csv (41 comarques) la cerca de la millor solució (-m) no acaba en un temps
+raonable, com es diu a l'enunciat. Per això el joc de proves només fa servir -m amb fitxers petits.
+
+
+2. Com compilar i executar
+Compilar:             make          (o: g++ -std=c++11 -O2 -o p2 *.cpp)
+Executar:             ./p2 [-h] | [-v|-m] [-p <double>] [-t <double>] [--hotels] fitxer
+Totes les proves:     ./executar_proves.sh
+                      (compila, executa totes les proves una darrere l'altra i compara cada sortida amb proves/<nom>.out;
+                       la línia del temps no es compara perquè canvia a cada execució)
+Regenerar sortides:   ./executar_proves.sh --genera
+Documentació:         doxygen Doxyfile   (queda a html/index.html, amb la part privada de les classes)
+
+
+3. Fitxers del lliurament
+Codi:         main.cpp, Parametres, Dades, Establiment, Candidats, Solucio, SolucionadorUna, SolucionadorMillor, Vorac,
+              Resultat (.h i .cpp) i eines.h / eines.cpp (de la pràctica 1, només per llegir els camps del CSV)
+Proves:       dades/ (fitxers de dades) i proves/ (sortides esperades)
+Script:       executar_proves.sh
+Documentació: carpeta html (doxygen) i informe.pdf
+
+
+4. Estructura del codi (resum)
+El backtracking segueix les tres classes dels apunts: Solucionador (SolucionadorUna i SolucionadorMillor), Solucio i Candidats.
+  - Cada nivell de l'arbre és una comarca. Els candidats són les posicions dels establiments d'aquella comarca.
+  - Solucio::acceptable comprova que el grup empresarial no estigui repetit (excepte Independent) i que el preu mitjà
+    final encara pugui quedar dins de l'interval, amb els preus mínim i màxim que encara es poden aconseguir
+    a les comarques que falten (només amb establiments de grups lliures).
+  - Solucio::potSerMillor poda les branques que no poden arribar al nombre d'activitats diferents de la millor solució.
+  - Solucio::esMillor compara: més activitats diferents, menys variació i menys preu mitjà.
+  - Dades::preprocessar ordena els establiments de cada comarca (més activitats primer, després el preu més proper a l'objectiu)
+    i calcula les taules de cotes. El seu cost entra al temps que es mostra.
+El voraç (Vorac) segueix l'esquema dels apunts (SeleccionarPrometedor, EsCompletable, Afegir) sobre tots els establiments.
+
+Dades que s'han de tenir en compte:
+  - La variació es calcula només amb les activitats que apareixen a la selecció (les que tenen 0 aparicions no compten).
+  - El temps mostrat és el del preprocessament més l'algorisme; no inclou la lectura del fitxer.
+  - Si dos establiments tenen el mateix nom, no passa res: es treballa per posició, no per nom.
+  - -v i -m alhora donen error (l'ajuda diu [-v|-m]). Una línia del CSV mal formada s'ignora amb un avís per cerr.
+  - A l'enunciat l'exemple "./p2 -t 0.1" mostra "Falta el valor de l'opció '-p'"; aquí aquest cas dóna "Falta el nom del
+    fitxer" (el -t sí que té valor). "Falta el valor" es dóna amb "./p2 -p -t 0.1" o quan l'opció és l'última.

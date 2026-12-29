@@ -1,0 +1,165 @@
+comarca,establiment,tipus,preu,grup,activitats
+Alt Empordà,Masia del Vent,agroturisme,95,Independent,Agroturisme-Artesania
+Alt Empordà,Hostal del Castell,hostal,80,Independent,Patrimoni-Arqueologia
+Alt Empordà,Hotel Tramuntana,hotel,115,Costa Hotels,Senderisme-Muntanya
+Alt Empordà,Can Salvat,casa rural,90,Independent,Enologia-Gastronomia
+Garrotxa,Hotel dels Volcans,hotel,110,Muntanya Hotels,Muntanya-Artesania
+Garrotxa,Can Roure,agroturisme,90,Independent,Agroturisme-Artesania
+Garrotxa,Refugi de la Fageda,refugi,70,Independent,Senderisme-Observació
+Garrotxa,Hotel de les Colades,hotel,105,Muntanya Hotels,Muntanya-Senderisme
+Gironès,Can Ter,agroturisme,85,Independent,Agroturisme-Pesca
+Gironès,Hostal del Riu,hostal,75,Independent,Pesca-Cuina
+Gironès,Hotel de Girona,hotel,115,Ciutats Hotels,Patrimoni-Compres
+Gironès,Casa del Barri Vell,casa rural,95,Independent,Patrimoni-Teatre
+Osona,Mas el Roure,agroturisme,88,Independent,Agroturisme-Enologia
+Osona,Hostal del Mercat,hostal,72,Independent,Compres-Cuina
+Osona,Hotel de la Plana,hotel,100,Independent,Golf-Gastronomia
+Osona,Mas de les Feixes,casa rural,90,Independent,Agroturisme-Artesania
+Bages,Hostal del Pont,hostal,78,Independent,Patrimoni-Pesca
+Bages,Hotel del Pla,hotel,105,Independent,Golf-Benestar
+Bages,Mas de les Tines,casa rural,92,Independent,Patrimoni-Arqueologia
+Bages,Casa del Celler,casa rural,88,Independent,Enologia-Cuina
+Baix Empordà,Mas de les Oliveres,agroturisme,98,Independent,Agroturisme-Enologia
+Baix Empordà,Hostal del Far,hostal,82,Independent,Platja
+Baix Empordà,Hotel de l'Estartit,hotel,125,Costa Hotels,Platja-Aquàtics
+Baix Empordà,Casa dels Pescadors,casa rural,90,Independent,Pesca-Gastronomia
+Alt Camp,Hotel de la Serra,hotel,105,Catalunya Hotels,Muntanya-Gastronomia
+Alt Camp,Casa del Prior,casa rural,88,Independent,Enologia-Patrimoni
+Alt Camp,Mas de la Vila,agroturisme,92,Independent,Agroturisme-Artesania
+Alt Camp,Hostal de Valls,hostal,76,Ciutats Hotels,Gastronomia-Compres
+Alta Ribagorça,Hotel de la Vall,hotel,112,Pirineus Hotels,Muntanya-Benestar
+Alta Ribagorça,Refugi de Boí,refugi,65,Independent,Muntanya-Aventura
+Alta Ribagorça,Casa de Taüll,casa rural,90,Independent,Patrimoni-Observació
+Alta Ribagorça,Mas de la Ribagorça,agroturisme,94,Independent,Agroturisme-Senderisme
+Anoia,Hotel de l'Anoia,hotel,98,Catalunya Hotels,Gastronomia-Benestar
+Anoia,Mas de la Conca,agroturisme,86,Independent,Agroturisme-Artesania
+Anoia,Casa dels Molins,casa rural,82,Independent,Patrimoni-Arqueologia
+Anoia,Hostal de la Plaça,hostal,74,Independent,Compres-Gastronomia
+Aran,Hotel de la Val,hotel,120,Pirineus Hotels,Muntanya-Benestar
+Aran,Refugi de Montgarri,refugi,70,Independent,Muntanya-Observació
+Aran,Casa de Vielha,casa rural,95,Independent,Senderisme-Aventura
+Aran,Borda de l'Aran,agroturisme,98,Independent,Agroturisme-Gastronomia
+Baix Camp,Hotel del Camp,hotel,108,Costa Hotels,Platja-Gastronomia
+Baix Camp,Mas de la Serra,agroturisme,92,Independent,Agroturisme-Enologia
+Baix Camp,Casa del Priorat,casa rural,88,Independent,Enologia-Patrimoni
+Baix Camp,Hostal de Reus,hostal,78,Ciutats Hotels,Compres-Teatre
+Baix Ebre,Hotel de l'Ebre,hotel,105,Delta Hotels,Aquàtics-Pesca
+Baix Ebre,Casa dels Tarongers,casa rural,87,Independent,Gastronomia-Artesania
+Baix Ebre,Mas de l'Ebre,agroturisme,94,Independent,Agroturisme-Pesca
+Baix Ebre,Hostal del Riu,hostal,76,Independent,Patrimoni-Arqueologia
+Baix Llobregat,Hotel del Delta,hotel,115,Ciutats Hotels,Gastronomia-Benestar
+Baix Llobregat,Casa de Montserrat,casa rural,92,Independent,Muntanya-Patrimoni
+Baix Llobregat,Mas de la Vall,agroturisme,90,Independent,Agroturisme-Artesania
+Baix Llobregat,Hostal del Parc,hostal,80,Catalunya Hotels,Compres-Teatre
+Baix Penedès,Hotel de la Platja,hotel,112,Costa Hotels,Platja-Aquàtics
+Baix Penedès,Mas del Penedès,agroturisme,94,Independent,Enologia-Gastronomia
+Baix Penedès,Casa de les Vinyes,casa rural,88,Independent,Enologia-Artesania
+Baix Penedès,Hostal del Vendrell,hostal,78,Independent,Patrimoni-Compres
+Barcelonès,Hotel de la Ciutat,hotel,135,Ciutats Hotels,Gastronomia-Patrimoni
+Barcelonès,Hostal del Raval,hostal,95,Independent,Música-Teatre
+Barcelonès,Casa del Born,casa rural,110,Independent,Patrimoni-Compres
+Barcelonès,Hotel de Montjuïc,hotel,125,Catalunya Hotels,Observació-Benestar
+Berguedà,Hotel del Cadí,hotel,102,Pirineus Hotels,Muntanya-Senderisme
+Berguedà,Refugi del Pedraforca,refugi,65,Muntanya Hotels,Muntanya-Aventura
+Berguedà,Mas del Berguedà,agroturisme,90,Independent,Agroturisme-Artesania
+Berguedà,Casa del Llobregat,casa rural,85,Independent,Pesca-Gastronomia
+Cerdanya,Hotel de la Cerdanya,hotel,118,Pirineus Hotels,Muntanya-Golf
+Cerdanya,Refugi del Cadí,refugi,68,Independent,Senderisme-Aventura
+Cerdanya,Casa de Puigcerdà,casa rural,96,Independent,Gastronomia-Patrimoni
+Cerdanya,Borda de Cerdanya,agroturisme,99,Independent,Agroturisme-Benestar
+Conca de Barberà,Hotel de Poblet,hotel,105,Patrimoni Turístic,Patrimoni-Enologia
+Conca de Barberà,Mas de la Conca,agroturisme,90,Independent,Agroturisme-Gastronomia
+Conca de Barberà,Casa del Cister,casa rural,84,Independent,Artesania-Patrimoni
+Conca de Barberà,Hostal de Montblanc,hostal,76,Ciutats Hotels,Arqueologia-Compres
+Garraf,Hotel del Garraf,hotel,118,Costa Hotels,Platja-Benestar
+Garraf,Casa de la Mar,casa rural,94,Independent,Platja-Gastronomia
+Garraf,Mas de Sitges,agroturisme,96,Independent,Enologia-Artesania
+Garraf,Hostal del Port,hostal,84,Independent,Compres-Teatre
+Garrigues,Hotel de l'Oli,hotel,98,Catalunya Hotels,Gastronomia-Enologia
+Garrigues,Mas de les Oliveres,agroturisme,88,Independent,Agroturisme-Artesania
+Garrigues,Casa de les Garrigues,casa rural,82,Independent,Enologia-Patrimoni
+Garrigues,Hostal de les Borges,hostal,72,Independent,Gastronomia-Arqueologia
+Lluçanès,Hotel del Lluçanès,hotel,96,Muntanya Hotels,Senderisme-Muntanya
+Lluçanès,Mas del Prat,agroturisme,88,Independent,Agroturisme-Artesania
+Lluçanès,Casa de Perafita,casa rural,84,Independent,Gastronomia-Enologia
+Lluçanès,Hostal del Lluçanès,hostal,74,Independent,Patrimoni-Compres
+Maresme,Hotel de la Costa,hotel,120,Costa Hotels,Platja-Aquàtics
+Maresme,Mas del Maresme,agroturisme,96,Independent,Enologia-Gastronomia
+Maresme,Casa de la Marina,casa rural,92,Independent,Pesca-Artesania
+Maresme,Hostal de Mataró,hostal,82,Ciutats Hotels,Compres-Teatre
+Moianès,Hotel del Moianès,hotel,98,Muntanya Hotels,Senderisme-Benestar
+Moianès,Mas de Moià,agroturisme,88,Independent,Agroturisme-Artesania
+Moianès,Casa del Moianès,casa rural,82,Independent,Patrimoni-Arqueologia
+Moianès,Hostal de l'Estany,hostal,74,Independent,Gastronomia-Compres
+Montsià,Hotel del Delta,hotel,112,Delta Hotels,Aquàtics-Observació
+Montsià,Casa dels Arrossars,casa rural,90,Independent,Gastronomia-Agroturisme
+Montsià,Mas del Montsià,agroturisme,94,Independent,Agroturisme-Pesca
+Montsià,Hostal de la Badia,hostal,80,Independent,Platja-Artesania
+Noguera,Hotel de Balaguer,hotel,98,Catalunya Hotels,Patrimoni-Gastronomia
+Noguera,Mas de la Noguera,agroturisme,90,Independent,Agroturisme-Artesania
+Noguera,Casa del Montsec,casa rural,86,Independent,Astronomia-Observació
+Noguera,Hostal del Segre,hostal,75,Independent,Pesca-Aventura
+Pallars Jussà,Hotel del Pallars,hotel,105,Pirineus Hotels,Muntanya-Gastronomia
+Pallars Jussà,Refugi de Tremp,refugi,68,Independent,Senderisme-Astronomia
+Pallars Jussà,Casa de la Conca,casa rural,88,Independent,Patrimoni-Arqueologia
+Pallars Jussà,Mas del Pallars,agroturisme,94,Independent,Agroturisme-Artesania
+Pallars Sobirà,Hotel de la Vall Fosca,hotel,115,Pirineus Hotels,Muntanya-Aventura
+Pallars Sobirà,Refugi de l'Alt Pallars,refugi,66,Muntanya Hotels,Senderisme-Observació
+Pallars Sobirà,Casa de Sort,casa rural,90,Independent,Gastronomia-Patrimoni
+Pallars Sobirà,Borda del Pallars,agroturisme,96,Independent,Agroturisme-Pesca
+Pla d'Urgell,Hotel del Pla,hotel,96,Catalunya Hotels,Gastronomia-Benestar
+Pla d'Urgell,Mas de l'Urgell,agroturisme,88,Independent,Agroturisme-Enologia
+Pla d'Urgell,Casa dels Canals,casa rural,82,Independent,Pesca-Artesania
+Pla d'Urgell,Hostal de Mollerussa,hostal,74,Independent,Compres-Gastronomia
+Pla de l'Estany,Hotel de l'Estany,hotel,102,Costa Hotels,Senderisme-Pesca
+Pla de l'Estany,Mas de l'Estany,agroturisme,90,Independent,Agroturisme-Gastronomia
+Pla de l'Estany,Casa de Banyoles,casa rural,86,Independent,Pesca-Patrimoni
+Pla de l'Estany,Hostal de l'Estany,hostal,76,Independent,Arqueologia-Compres
+Priorat,Hotel del Priorat,hotel,108,Serveis Turístics,Enologia-Gastronomia
+Priorat,Mas del Vi,agroturisme,94,Independent,Enologia-Agroturisme
+Priorat,Casa del Montsant,casa rural,88,Independent,Muntanya-Observació
+Priorat,Hostal de Falset,hostal,76,Patrimoni Turístic,Patrimoni-Arqueologia
+Ribera d'Ebre,Hotel de l'Ebre,hotel,102,Delta Hotels,Pesca-Aquàtics
+Ribera d'Ebre,Mas de la Ribera,agroturisme,90,Independent,Agroturisme-Gastronomia
+Ribera d'Ebre,Casa del Riu,casa rural,84,Independent,Pesca-Artesania
+Ribera d'Ebre,Hostal de Móra,hostal,74,Independent,Patrimoni-Compres
+Ripollès,Hotel del Ripollès,hotel,108,Pirineus Hotels,Muntanya-Senderisme
+Ripollès,Refugi del Ter,refugi,65,Muntanya Hotels,Muntanya-Aventura
+Ripollès,Casa de Ripoll,casa rural,88,Independent,Patrimoni-Arqueologia
+Ripollès,Mas del Ripollès,agroturisme,94,Independent,Agroturisme-Artesania
+Segarra,Hotel de la Segarra,hotel,94,Catalunya Hotels,Patrimoni-Gastronomia
+Segarra,Mas de la Segarra,agroturisme,86,Independent,Agroturisme-Enologia
+Segarra,Casa de Cervera,casa rural,82,Independent,Arqueologia-Artesania
+Segarra,Hostal de la Segarra,hostal,72,Independent,Compres-Gastronomia
+Segrià,Hotel de Lleida,hotel,105,Ciutats Hotels,Gastronomia-Patrimoni
+Segrià,Mas del Segrià,agroturisme,88,Independent,Agroturisme-Artesania
+Segrià,Casa de l'Horta,casa rural,84,Independent,Enologia-Cuina
+Segrià,Hostal de la Seu,hostal,76,Independent,Compres-Teatre
+Selva,Hotel de la Selva,hotel,112,Costa Hotels,Platja-Benestar
+Selva,Mas de les Guilleries,agroturisme,94,Independent,Agroturisme-Senderisme
+Selva,Casa de la Tordera,casa rural,88,Independent,Senderisme-Artesania
+Selva,Hostal de Blanes,hostal,82,Independent,Platja-Gastronomia
+Solsonès,Hotel del Solsonès,hotel,98,Muntanya Hotels,Muntanya-Benestar
+Solsonès,Mas del Solsonès,agroturisme,88,Independent,Agroturisme-Artesania
+Solsonès,Casa de Solsona,casa rural,84,Independent,Patrimoni-Arqueologia
+Solsonès,Refugi del Port del Comte,refugi,66,Independent,Muntanya-Aventura
+Tarragonès,Hotel de Tarragona,hotel,115,Ciutats Hotels,Patrimoni-Gastronomia
+Tarragonès,Hotel de la Costa Daurada,hotel,125,Costa Hotels,Platja-Aquàtics
+Tarragonès,Casa del Camp,casa rural,90,Independent,Enologia-Artesania
+Tarragonès,Hostal de Tarragona,hostal,80,Independent,Arqueologia-Compres
+Terra Alta,Hotel de la Terra Alta,hotel,102,Serveis Turístics,Enologia-Gastronomia
+Terra Alta,Mas de la Terra Alta,agroturisme,90,Independent,Agroturisme-Enologia
+Terra Alta,Casa de Gandesa,casa rural,84,Independent,Patrimoni-Artesania
+Terra Alta,Hostal de la Terra Alta,hostal,74,Independent,Arqueologia-Gastronomia
+Urgell,Hotel de l'Urgell,hotel,96,Catalunya Hotels,Gastronomia-Patrimoni
+Urgell,Mas de l'Urgell,agroturisme,88,Independent,Agroturisme-Enologia
+Urgell,Casa de Tàrrega,casa rural,82,Independent,Arqueologia-Artesania
+Urgell,Hostal de l'Urgell,hostal,72,Independent,Compres-Gastronomia
+Vallès Occidental,Hotel del Vallès,hotel,112,Ciutats Hotels,Gastronomia-Benestar
+Vallès Occidental,Mas de Sant Cugat,agroturisme,96,Independent,Agroturisme-Artesania
+Vallès Occidental,Casa de Terrassa,casa rural,90,Independent,Patrimoni-Teatre
+Vallès Occidental,Hostal del Vallès,hostal,82,Catalunya Hotels,Compres-Gastronomia
+Vallès Oriental,Hotel del Montseny,hotel,110,Muntanya Hotels,Muntanya-Senderisme
+Vallès Oriental,Mas del Vallès,agroturisme,92,Independent,Agroturisme-Enologia
+Vallès Oriental,Casa del Montseny,casa rural,88,Independent,Senderisme-Artesania
+Vallès Oriental,Hostal de Granollers,hostal,80,Ciutats Hotels,Compres-Teatre

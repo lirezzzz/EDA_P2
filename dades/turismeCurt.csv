@@ -1,0 +1,70 @@
+comarca,establiment,tipus,preu,grup,activitats
+Alt Empordà,Masia del Vent,agroturisme,95,Independent,Agroturisme-Artesania
+Alt Empordà,Hostal del Castell,hostal,80,Independent,Patrimoni-Arqueologia
+Alt Empordà,Hotel Tramuntana,hotel,115,Costa Hotels,Senderisme-Muntanya
+Alt Empordà,Can Salvat,casa rural,90,Independent,Enologia-Gastronomia
+Alt Empordà,Refugi de l’Albera,refugi,65,Independent,Muntanya-Observació
+Alt Empordà,Hotel de les Vinyes,hotel,105,Serveis Turístics,Enologia
+Alt Empordà,Casa del Pescador,casa rural,85,Independent,Pesca-Platja
+Alt Empordà,Hostal Sant Pere,hostal,75,Independent,Patrimoni-Compres
+Alt Empordà,Mas dels Artesans,agroturisme,88,Independent,Artesania-Agroturisme
+Alt Empordà,Hotel Mediterrani,hotel,130,Costa Hotels,Platja-Aquàtics
+Alt Empordà,Can Roca Vella,casa rural,92,Independent,Senderisme-Gastronomia
+Alt Empordà,Hotel Cap de Creus,hotel,125,Costa Hotels,Platja-Gastronomia
+Garrotxa,Hotel dels Volcans,hotel,110,Muntanya Hotels,Muntanya-Artesania
+Garrotxa,Can Roure,agroturisme,90,Independent,Agroturisme-Artesania
+Garrotxa,Refugi de la Fageda,refugi,70,Independent,Senderisme-Observació
+Garrotxa,Hotel de les Colades,hotel,105,Muntanya Hotels,Muntanya-Senderisme
+Garrotxa,Mas del Volcà,casa rural,95,Independent,Gastronomia
+Garrotxa,Hostal de Besalú,hostal,78,Patrimoni Turístic,Patrimoni-Arqueologia
+Garrotxa,Can Roures Vells,casa rural,85,Independent,Artesania-Observació
+Garrotxa,Hotel de la Vall,hotel,100,Independent,Benestar-Senderisme
+Garrotxa,Mas de la Fageda,agroturisme,98,Independent,Agroturisme-Gastronomia
+Garrotxa,Hostal dels Ponts,hostal,72,Patrimoni Turístic,Patrimoni-Compres
+Garrotxa,Casa del Bosc,casa rural,82,Independent,Muntanya-Astronomia
+Gironès,Can Ter,agroturisme,85,Independent,Agroturisme-Pesca
+Gironès,Hostal del Riu,hostal,75,Independent,Pesca-Cuina
+Gironès,Hotel de Girona,hotel,115,Ciutats Hotels,Patrimoni-Compres
+Gironès,Casa del Barri Vell,casa rural,95,Independent,Patrimoni-Teatre
+Gironès,Hotel de les Onades,hotel,105,Costa Hotels,Gastronomia-Cuina
+Gironès,Mas de l’Horta,agroturisme,88,Independent,Agroturisme-Artesania
+Gironès,Hotel de la Devesa,hotel,108,Ciutats Hotels,Benestar
+Gironès,Hostal del Mercat,hostal,80,Independent,Gastronomia-Compres
+Gironès,Can del Ter,casa rural,82,Independent,Pesca-Senderisme
+Gironès,Hotel dels Museus,hotel,112,Ciutats Hotels,Patrimoni-Música
+Osona,Mas el Roure,agroturisme,88,Independent,Agroturisme-Enologia
+Osona,Hostal del Mercat,hostal,72,Independent,Compres-Cuina
+Osona,Hotel de la Plana,hotel,100,Independent,Golf-Gastronomia
+Osona,Mas de les Feixes,casa rural,90,Independent,Agroturisme-Artesania
+Osona,Refugi del Collsacabra,refugi,68,Muntanya Hotels,Muntanya-Aventura
+Osona,Casa de la Fageda,casa rural,84,Independent,Senderisme-Observació
+Osona,Hotel del Ter,hotel,105,Independent,Pesca-Senderisme
+Osona,Hostal de Vic,hostal,78,Ciutats Hotels,Patrimoni-Compres
+Osona,Can de la Plana,agroturisme,92,Independent,Gastronomia-Enologia
+Osona,Hotel del Montseny,hotel,115,Muntanya Hotels,Senderisme-Muntanya
+Osona,Hotel de les Guilleries,hotel,110,Muntanya Hotels,Aventura-Observació
+Bages,Hostal del Pont,hostal,78,Independent,Patrimoni-Pesca
+Bages,Hotel del Pla,hotel,105,Independent,Golf-Benestar
+Bages,Mas de les Tines,casa rural,92,Independent,Patrimoni-Arqueologia
+Bages,Casa del Celler,casa rural,88,Independent,Enologia-Cuina
+Bages,Hotel de Cardener,hotel,110,Serveis Turístics,Pesca-Senderisme
+Bages,Hotel de Montserrat,hotel,120,Serveis Turístics,Muntanya-Patrimoni
+Bages,Mas de la Vinya,agroturisme,100,Independent,Enologia-Gastronomia
+Bages,Hostal de la Plaça,hostal,74,Independent,Artesania-Compres
+Bages,Mas de la Serra,agroturisme,95,Independent,Agroturisme-Senderisme
+Bages,Refugi de Montserrat,refugi,65,Independent,Muntanya-Astronomia
+Bages,Hotel de les Vinyes,hotel,115,Independent,Enologia-Gastronomia
+Bages,Can del Bages,casa rural,86,Independent,Patrimoni
+Baix Empordà,Mas de les Oliveres,agroturisme,98,Independent,Agroturisme-Enologia
+Baix Empordà,Hostal del Far,hostal,82,Independent,Platja
+Baix Empordà,Hotel de l’Estartit,hotel,125,Costa Hotels,Platja-Aquàtics
+Baix Empordà,Casa dels Pescadors,casa rural,90,Independent,Pesca-Gastronomia
+Baix Empordà,Mas de les Vinyes,agroturisme,100,Independent,Enologia-Artesania
+Baix Empordà,Hotel del Golf,hotel,140,Costa Hotels,Golf-Benestar
+Baix Empordà,Hostal de Pals,hostal,85,Independent,Patrimoni-Compres
+Baix Empordà,Hotel de la Costa,hotel,130,Costa Hotels,Platja-Aquàtics
+Baix Empordà,Can Bisbal,casa rural,88,Independent,Artesania-Patrimoni
+Baix Empordà,Hotel del Mediterrani,hotel,118,Serveis Turístics,Platja
+Baix Empordà,Mas del Ter,agroturisme,94,Independent,Agroturisme
+Baix Empordà,Casa de les Calelles,casa rural,92,Independent,Senderisme-Platja
+Baix Empordà,Hostal de l’Empordà,hostal,79,Independent,Gastronomia-Enologia
