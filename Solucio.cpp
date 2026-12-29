@@ -37,38 +37,10 @@ bool Solucio::acceptable(const Candidats &iCan) const {
         return false;
 
     double suma = sumaPreu + e.obtPreu();
-    // primer una comprovació barata amb les cotes precalculades i, si passa, la ajustada als grups
+    // el preu mitjà final només pot quedar dins l'interval si el preu parcial més el que
+    // sumarien les comarques que falten (com a mínim i com a màxim) arriba a l'interval
     return suma + dades->minPreuResta(niv + 1) <= sumaMax + EPSILON
-        && suma + dades->maxPreuResta(niv + 1) >= sumaMin - EPSILON
-        && cotesCompatibles(suma, e.obtGrup());
-}
-
-bool Solucio::cotesCompatibles(double suma, int grupNou) const {
-    double minim = 0.0, maxim = 0.0;
-
-    for (int c = niv + 1; c < nComarques; c++) {
-        const vector<Establiment> &v = dades->establiments(c);
-        bool hiHaCandidat = false;
-        double mn = 0.0, mx = 0.0;
-
-        for (size_t i = 0; i < v.size(); i++) {
-            int g = v[i].obtGrup();
-            if (g != GRUP_INDEPENDENT && (g == grupNou || grupUsat[g]))
-                continue;
-            if (!hiHaCandidat) {
-                mn = mx = v[i].obtPreu();
-                hiHaCandidat = true;
-            } else {
-                mn = min(mn, v[i].obtPreu());
-                mx = max(mx, v[i].obtPreu());
-            }
-        }
-        if (!hiHaCandidat)      // una comarca que falta es queda sense cap establiment possible
-            return false;
-        minim += mn;
-        maxim += mx;
-    }
-    return suma + minim <= sumaMax + EPSILON && suma + maxim >= sumaMin - EPSILON;
+        && suma + dades->maxPreuResta(niv + 1) >= sumaMin - EPSILON;
 }
 
 void Solucio::anotar(const Candidats &iCan) {

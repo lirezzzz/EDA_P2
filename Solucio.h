@@ -38,9 +38,11 @@ public:
     /**
      * @brief Diu si el candidat es pot afegir a la solució.
      * @pre  no completa() i no iCan.esFi()
-     * @post Retorna cert si el grup empresarial de l'establiment no és ja a la solució
-     *       (excepte Independent) i el preu mitjà final encara pot quedar dins de l'interval,
-     *       tenint en compte els preus mínim i màxim de les comarques que falten.
+     * @post Retorna cert si compleix les restriccions del problema: el grup empresarial de
+     *       l'establiment no és ja a la solució (excepte Independent) i el preu mitjà final
+     *       encara pot quedar dins de l'interval, tenint en compte la suma dels preus mínims i
+     *       la dels màxims de les comarques que falten (precalculades a Dades).
+     *       No fa servir cap informació de la millor solució: no és una poda.
      */
     bool acceptable(const Candidats &iCan) const;
 
@@ -80,13 +82,6 @@ public:
     vector<int> obtSeleccio() const;
 
 private:
-    /**
-     * Retorna cert si, havent triat un establiment del grup grupNou amb la suma de preus suma,
-     * les comarques niv+1..nComarques-1 encara poden aconseguir una suma dins dels límits
-     * fent servir només establiments de grups lliures (o Independent).
-     */
-    bool cotesCompatibles(double suma, int grupNou) const;
-
     /** Nombre d'activitats diferents cobertes. */
     int nActivitatsDiferents() const;
     /** Diferència entre el màxim i el mínim d'aparicions de les activitats cobertes. */

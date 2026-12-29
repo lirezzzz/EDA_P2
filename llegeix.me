@@ -38,10 +38,11 @@ Documentació: carpeta html (doxygen) i informe.pdf
 4. Estructura del codi (resum)
 El backtracking segueix les tres classes dels apunts: Solucionador (SolucionadorUna i SolucionadorMillor), Solucio i Candidats.
   - Cada nivell de l'arbre és una comarca. Els candidats són les posicions dels establiments d'aquella comarca.
-  - Solucio::acceptable comprova que el grup empresarial no estigui repetit (excepte Independent) i que el preu mitjà
-    final encara pugui quedar dins de l'interval, amb els preus mínim i màxim que encara es poden aconseguir
-    a les comarques que falten (només amb establiments de grups lliures).
-  - Solucio::potSerMillor poda les branques que no poden arribar al nombre d'activitats diferents de la millor solució.
+  - Solucio::acceptable comprova les restriccions del problema: que el grup empresarial no estigui repetit (excepte
+    Independent) i que el preu mitjà final encara pugui quedar dins de l'interval, amb la suma dels preus mínims i la dels
+    màxims de les comarques que falten. El backtracking de la primera solució només fa servir això (no té poda).
+  - Solucio::potSerMillor és l'única poda (només a -m): descarta les branques que no poden arribar al nombre d'activitats
+    diferents de la millor solució trobada.
   - Solucio::esMillor compara: més activitats diferents, menys variació i menys preu mitjà.
   - Dades::preprocessar ordena els establiments de cada comarca (més activitats primer, després el preu més proper a l'objectiu)
     i calcula les taules de cotes. El seu cost entra al temps que es mostra.
